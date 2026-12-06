@@ -5,12 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack source zip if present
+      - name: Unpack source zip
         run: |
-          if [ -f MythicArms-1.20.1-source.zip ]; then
-            rm -rf src
-            unzip -o MythicArms-1.20.1-source.zip -x ".github/*"
-          fi
+          rm -rf src
+          unzip -o "MythicArms-1.20.1-source (2) (1).zip" -x ".github/*"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
